@@ -1,0 +1,343 @@
+html {
+  box-sizing: border-box;
+}
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.2;
+  color: #fff;
+  background-color: #141418;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+.container {
+  width: 100%;
+  max-width: 1180px;
+  padding: 0 10px;
+  margin: 0 auto;
+}
+.header {
+  background-color: #141418;
+  border-bottom: 1px solid #2a2f3a;
+}
+.header__wrapper {
+  width: 100%;
+  max-width: 1440px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 0;
+}
+.header__logo {
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.header__list {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+.promo {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 60px;
+}
+.promo__inner {
+  padding: 150px 0 120px 0;
+}
+.promo__title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.promo__subtitle {
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+.promo__text {
+  margin-bottom: 30px;
+}
+.promo__text span {
+  color: rgb(77, 210, 255);
+}
+.promo__btn {
+  text-transform: uppercase;
+  display: inline-block;
+  font-weight: 600;
+  padding: 13px;
+  border: 2px solid #e6c201;
+  border-radius: 15px;
+  background: #e6c201;
+  background: linear-gradient(
+    124deg,
+    rgba(230, 194, 1, 1) 0%,
+    rgba(254, 237, 73, 1) 50%,
+    rgba(230, 194, 1, 1) 100%
+  );
+  color: #000;
+}
+.promo__btn:hover {
+  background: #e6c201;
+  background: linear-gradient(
+    124deg,
+    rgba(230, 194, 1, 1) 0%,
+    rgba(255, 240, 110, 1) 42%,
+    rgba(230, 194, 1, 1) 100%
+  );
+}
+.concert {
+  margin-bottom: 60px;
+}
+.concert__top {
+  border: 1px solid #2a2f3a;
+  border-radius: 12px;
+  margin-bottom: 140px;
+}
+.concert__table {
+  width: 100%;
+}
+.concert__title {
+  font-size: 18px;
+  font-weight: 700;
+  background-color: #1b1e29;
+  border-bottom: 1px solid #2a2f3a;
+  padding: 20px;
+  border-radius: 12px 12px 0 0;
+}
+.table__title {
+  color: #aeb3be;
+  background-color: #1b1e29;
+}
+.table__title th {
+  padding: 20px;
+  text-align-last: left;
+  border-bottom: 1px solid #2a2f3a;
+}
+.table__descr {
+  background-color: #151821;
+}
+.table__descr-text td {
+  padding: 20px;
+  border-bottom: 1px solid #2a2f3a;
+}
+.table__descr-text:last-child td {
+  border-bottom: none;
+}
+.table__descr-text:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+}
+
+.table__descr-text:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+}
+
+.concert__btn {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.2;
+  padding: 12px 17px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  background-color: #f82c56;
+}
+
+.team__title {
+  text-align: center;
+}
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+.team__items {
+  display: flex;
+  justify-content: space-between;
+}
+.team__item {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #2a2f3a;
+  border-radius: 12px;
+  max-width: 297px;
+  overflow: hidden;
+}
+.team__img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 4 / 5;
+  border-radius: 12px 12px 0 0;
+}
+.team__text {
+  padding: 15px 12px;
+  color: #aeb3be;
+  background-color: #1b1e29;
+}
+.history {
+  padding: 80px 0;
+  background: #121c21;
+  background: linear-gradient(
+    145deg,
+    rgba(18, 28, 33, 1) 0%,
+    rgba(23, 23, 29, 1) 51%,
+    rgba(30, 17, 22, 1) 100%
+  );
+}
+.history__text {
+  margin-bottom: 25px;
+}
+.history__img {
+  float: right;
+  width: 444px;
+  max-width: 40%;
+  height: auto;
+  margin-left: 30px;
+  margin-bottom: 18px;
+  display: block;
+  object-fit: cover;
+  border: 1px solid #2a2f3a;
+}
+.contacts {
+  padding: 80px 0;
+  background: #1e111603;
+  background: linear-gradient(
+    145deg,
+    rgba(30, 17, 22, 1) 0%,
+    rgba(23, 23, 29, 1) 50%,
+    rgba(18, 28, 33, 1) 100%
+  );
+}
+
+.contacts__title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.contacts__text {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.contact__box {
+  display: flex;
+  gap: 32px;
+  justify-content: space-between;
+}
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 20px;
+}
+.form__row {
+  display: flex;
+  gap: 16px;
+}
+.form__group {
+  width: 100%;
+}
+
+.form__text {
+  padding-bottom: 8px;
+}
+.form__input {
+  width: 100%;
+  background-color: #1b1e29;
+  border-radius: 6px;
+  border: 1px solid #2a2f3a;
+  margin-bottom: 20px;
+  padding: 10px;
+  margin-top: 8px;
+  color: #fff;
+}
+.form__textarea {
+  width: 562px;
+  background-color: #1b1e29;
+  border-radius: 6px;
+  border: 1px solid #2a2f3a;
+  resize: none;
+  min-height: 100px;
+  color: #fff;
+  padding: 10px;
+}
+.form__textarea::placeholder {
+  padding: 5px;
+}
+.form__btn {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.2;
+  padding: 12px 17px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  background-color: #f82c56;
+}
+.location {
+  width: 100%;
+  border: 1px solid #2a2f3a;
+  background-color: #1b1e29;
+  border-radius: 12px;
+}
+.locatio__title {
+  padding-top: 20px;
+  padding-left: 20px;
+}
+
+.map {
+  height: 300px;
+  width: 520px;
+  border-radius: 12px;
+  margin: 20px;
+}
+.footer {
+  padding: 50px 0;
+}
+.footer__social {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  color: #a4a9b4;
+}
+
+.footer__socials-list {
+  display: flex;
+  gap: 8px;
+}
+.footer__socials-item::after {
+  content: "·";
+}
+.footer__socials-item:last-child::after {
+  content: "";
+}
+
+.footer__contacts-list {
+  display: flex;
+  gap: 8px;
+}
+.footer__contacts-item::after {
+  content: "·";
+}
+.footer__contacts-item:last-child::after {
+  content: "";
+}

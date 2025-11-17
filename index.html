@@ -67,42 +67,52 @@
         <div class="container">
           <div class="concert__top">
             <h3 class="concert__title">Найближчі концерти</h3>
-            <table class="concert__table">
-              <thead class="table__title">
-                <tr>
-                  <th scope="col">Місто / Заклад</th>
-                  <th scope="col">К-сть місць</th>
-                  <th scope="col">Дата і час</th>
-                  <th scope="col" aria-label="Дія"></th>
-                </tr>
-              </thead>
-              <tbody class="table__descr">
-                <tr class="table__descr-text">
-                  <td>Київ — Docker-G Pub</td>
-                  <td>250</td>
-                  <td>25.10.2025, 19:00</td>
-                  <td><button class="concert__btn">Замовити квиток</button></td>
-                </tr>
-                <tr class="table__descr-text">
-                  <td>Львів — !FESTrepublic</td>
-                  <td>400</td>
-                  <td>01.11.2025, 20:00</td>
-                  <td><button class="concert__btn">Замовити квиток</button></td>
-                </tr>
-                <tr class="table__descr-text">
-                  <td>Одеса — Зелен театр</td>
-                  <td>700</td>
-                  <td>09.11.2025, 19:30</td>
-                  <td><button class="concert__btn">Замовити квиток</button></td>
-                </tr>
-                <tr class="table__descr-text">
-                  <td>Харків — ArtZavod</td>
-                  <td>500</td>
-                  <td>16.11.2025, 19:00</td>
-                  <td><button class="concert__btn">Замовити квиток</button></td>
-                </tr>
-              </tbody>
-            </table>
+            <div class="table__wrap">
+              <table class="concert__table">
+                <thead class="table__title">
+                  <tr>
+                    <th scope="col">Місто / Заклад</th>
+                    <th scope="col">К-сть місць</th>
+                    <th scope="col">Дата і час</th>
+                    <th scope="col" aria-label="Дія"></th>
+                  </tr>
+                </thead>
+                <tbody class="table__descr">
+                  <tr class="table__descr-text">
+                    <td>Київ — Docker-G Pub</td>
+                    <td>250</td>
+                    <td>25.10.2025, 19:00</td>
+                    <td>
+                      <button class="concert__btn">Замовити квиток</button>
+                    </td>
+                  </tr>
+                  <tr class="table__descr-text">
+                    <td>Львів — !FESTrepublic</td>
+                    <td>400</td>
+                    <td>01.11.2025, 20:00</td>
+                    <td>
+                      <button class="concert__btn">Замовити квиток</button>
+                    </td>
+                  </tr>
+                  <tr class="table__descr-text">
+                    <td>Одеса — Зелен театр</td>
+                    <td>700</td>
+                    <td>09.11.2025, 19:30</td>
+                    <td>
+                      <button class="concert__btn">Замовити квиток</button>
+                    </td>
+                  </tr>
+                  <tr class="table__descr-text">
+                    <td>Харків — ArtZavod</td>
+                    <td>500</td>
+                    <td>16.11.2025, 19:00</td>
+                    <td>
+                      <button class="concert__btn">Замовити квиток</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
           <div class="team">
             <h2 class="team__title title">Учасники гурту</h2>
@@ -172,7 +182,12 @@
             </p>
             <div class="contact__box">
               <div class="contacts__form">
-                <form action="" class="contact__form">
+                <form
+                  id="contact-form"
+                  class="contact__form"
+                  method="GET"
+                  action="https://example.com/submit"
+                >
                   <div class="form__row">
                     <div class="form__group">
                       <label class="form__text">Ім'я</label>
@@ -185,13 +200,13 @@
                   </div>
                   <label class="form__text">Повідомлення</label>
                   <textarea
-                    name=""
-                    id=""
+                    id="message"
+                    name="message"
                     class="form__textarea"
                     placeholder="Розкажи про свої ідеї..."
                   ></textarea>
+                  <button type="submit" class="form__btn">Відправити</button>
                 </form>
-                <button type="submit" class="form__btn">Замовити</button>
               </div>
               <div class="location">
                 <h2 class="locatio__title">Наше місце знаходження</h2>
@@ -249,6 +264,23 @@
         </div>
       </div>
     </footer>
+    <div
+      id="modal"
+      class="modal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="modal__overlay" data-close></div>
+      <div class="modal__content" role="document">
+        <button class="modal__close" aria-label="Закрити">✕</button>
+        <h3 id="modal-title" class="modal__title">...</h3>
+        <p id="modal-body" class="modal__text">...</p>
+        <div class="modal__actions">
+          <a id="modal-action" class="modal__btn" href="#">OK</a>
+        </div>
+      </div>
+    </div>
     <script src="js/main.js"></script>
   </body>
 </html>

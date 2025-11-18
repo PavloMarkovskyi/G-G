@@ -1,7 +1,26 @@
+const body = document.body;
 const menuBtn = document.querySelector(".menu__btn");
 const menuMobile = document.querySelector(".header__menu-list");
 menuBtn.addEventListener("click", () => {
   menuMobile.classList.toggle("menu--open");
+  if (menuMobile.classList.contains("menu--open")) {
+    body.classList.add("no-scroll");
+  } else {
+    body.classList.remove("no-scroll");
+  }
+});
+
+const menulink = document.querySelectorAll(".header__link");
+
+menulink.forEach((link) => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    const targetId = link.getAttribute("href").substring(1);
+    const targetSection = document.getElementById(targetId);
+    targetSection.scrollIntoView({ behavior: "smooth" });
+    menuMobile.classList.remove("menu--open");
+    body.classList.remove("no-scroll");
+  });
 });
 
 document.addEventListener("DOMContentLoaded", () => {
